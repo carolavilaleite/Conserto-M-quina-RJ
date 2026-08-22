@@ -6,6 +6,16 @@
   <title>Conserto Máquina RJ | Assistência Técnica de Máquinas de Lavar e Lava e Seca</title>
   <meta name="description" content="Assistência técnica especializada em conserto de máquinas de lavar e lava e seca no Rio de Janeiro. Atendimento no mesmo dia, garantia de 90 dias e peças originais.">
   
+  <!-- GOOGLE TAG (GTAG.JS) - GOOGLE ADS ADS TRACKING -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18404881782"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18404881782');
+  </script>
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Lucide Icons -->
@@ -29,7 +39,6 @@
   <div class="bg-amber-400 text-slate-900 text-xs md:text-sm font-bold py-2 text-center px-4 shadow-inner flex justify-center items-center gap-4">
     <span>⚡ Atendimento Hoje • Técnico em Até 2 Horas • Garantia de 90 Dias</span>
     <a href="https://instagram.com/consertomaquinarj" target="_blank" class="hidden md:inline-flex items-center gap-1.5 text-slate-900 font-extrabold hover:opacity-80 transition-all">
-      <!-- SVG NATIVO DO INSTAGRAM (GARANTIDO) -->
       <svg class="w-4 h-4 fill-slate-900" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
         <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
       </svg>
@@ -41,7 +50,7 @@
   <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center">
       
-      <!-- LOGO VETORIAL EXATAMENTE IGUAL À SUA IMAGEM -->
+      <!-- LOGO VETORIAL -->
       <a href="#" class="flex items-center gap-2 group">
         <div class="w-48 md:w-64 h-auto">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="100%" height="100%">
@@ -85,7 +94,7 @@
       </a>
 
       <!-- BOTAO DE CONTATO -->
-      <a href="https://wa.me/5531973082033?text=Olá,%20vi%20o%20anúncio%20no%20Google%20e%20preciso%20de%20um%20técnico%20para%20minha%20máquina%20de%20lavar!" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-md text-xs md:text-sm">
+      <a href="https://wa.me/5531973082033?text=Olá,%20vi%20o%20anúncio%20no%20Google%20e%20preciso%20de%20um%20técnico%20para%20minha%20máquina%20de%20lavar!" onclick="trackConversion()" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-md text-xs md:text-sm">
         <i data-lucide="message-circle" class="w-4 h-4 md:w-5 md:h-5"></i>
         <span>Chamar no WhatsApp</span>
       </a>
@@ -128,7 +137,7 @@
         </div>
 
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="https://wa.me/5531973082033?text=Olá,%20preciso%20agendar%20uma%20visita%20técnica%20hoje!" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-extrabold text-center text-base md:text-lg px-6 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3">
+          <a href="https://wa.me/5531973082033?text=Olá,%20preciso%20agendar%20uma%20visita%20técnica%20hoje!" onclick="trackConversion()" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-extrabold text-center text-base md:text-lg px-6 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3">
             <i data-lucide="message-circle" class="w-6 h-6"></i>
             <span>Agendar Visita no WhatsApp</span>
           </a>
@@ -139,7 +148,7 @@
         </div>
       </div>
 
-      <!-- Card com Prova Social e Confiança -->
+      <!-- Card com Prova Social -->
       <div class="relative">
         <div class="bg-slate-800/90 backdrop-blur-md p-5 rounded-2xl border border-slate-700 shadow-2xl">
           <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80" alt="Conserto de Máquina de Lavar" class="rounded-xl w-full h-64 md:h-72 object-cover mb-4">
@@ -156,7 +165,6 @@
               <p class="text-xs text-slate-300 font-medium">Avaliação 4.9/5 no Google</p>
             </div>
             <a href="https://instagram.com/consertomaquinarj" target="_blank" class="bg-blue-600/30 text-blue-200 text-xs font-bold px-3 py-1.5 rounded-full border border-blue-400/30 flex items-center gap-1.5 hover:bg-blue-600/50 transition-all">
-              <!-- SVG NATIVO DO INSTAGRAM NO CARD -->
               <svg class="w-4 h-4 fill-amber-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
               </svg>
@@ -303,7 +311,6 @@
             Assistência técnica multimarcas especializada em manutenção preventivas e corretivas de lavadoras e lava e seca.
           </p>
           <a href="https://instagram.com/consertomaquinarj" target="_blank" class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold bg-slate-900 border border-slate-800 px-3 py-1.5 rounded-lg hover:bg-slate-800 transition-all">
-            <!-- SVG NATIVO DO INSTAGRAM NO RODAPÉ -->
             <svg class="w-4 h-4 fill-amber-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
             </svg>
@@ -386,13 +393,13 @@
 
   <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
   <div class="fixed bottom-4 right-4 z-50">
-    <a href="https://wa.me/5531973082033?text=Olá!%20Vim%20pelo%20Google%20e%20preciso%20de%20conserto%20para%20minha%20máquina!" target="_blank" class="btn-pulse bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center gap-2 border-2 border-white">
+    <a href="https://wa.me/5531973082033?text=Olá!%20Vim%20pelo%20Google%20e%20preciso%20de%20conserto%20para%20minha%20máquina!" onclick="trackConversion()" target="_blank" class="btn-pulse bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center gap-2 border-2 border-white">
       <i data-lucide="message-circle" class="w-7 h-7"></i>
       <span class="hidden md:inline font-extrabold pr-2">Falar no WhatsApp</span>
     </a>
   </div>
 
-  <!-- JAVASCRIPT DA CALCULADORA -->
+  <!-- JAVASCRIPT DA CALCULADORA E RASTREAMENTO -->
   <script>
     lucide.createIcons();
 
@@ -414,11 +421,19 @@
       element.classList.add('border-blue-600', 'bg-blue-50', 'text-blue-700');
     }
 
+    function trackConversion() {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {'send_to': 'AW-18404881782'});
+      }
+    }
+
     function enviarWhatsapp() {
       if (!dadosSelecao.marca || !dadosSelecao.problema) {
         alert('Por favor, selecione a marca e o problema da sua máquina.');
         return;
       }
+
+      trackConversion();
 
       const telefone = "5531973082033"; 
       const texto = `Olá! Vim pelo Google (Conserto Máquina RJ):\n- *Marca:* ${dadosSelecao.marca}\n- *Problema:* ${dadosSelecao.problema}\n\nPode me passar o valor estimado da visita/conserto?`;
